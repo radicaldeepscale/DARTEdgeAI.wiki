@@ -1,8 +1,8 @@
-Welcome to the DARTEdge AI wiki!
+Welcome to the DARTE 
+[DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11312889/DART.Edge.AI.pdf)
+dge AI wiki!
 
-DARTEdge AI Low-level Language.
-[DARTEdgeAI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11311941/DARTEdgeAI.pdf)
-
+DART Edge AI Low-level Language.
 
 The Intial main Branch upload consisted of a test with ChatGPT. Having not the hardware and OS desired to Prototype Embedding Characters in the Silicon Components, ChatGPT was able to emulate the materials for Prototyping - countering the lack of budget as well the current optimal production necessity being on the road at the time of this report.
 
