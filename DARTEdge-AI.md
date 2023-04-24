@@ -1,6 +1,4 @@
 Welcome to the DART Edge AI wiki!
-[DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11312889/DART.Edge.AI.pdf)
-
 
 DART Edge AI Low-level Language.
 
@@ -27,3 +25,5 @@ Radical Deepscale LLC
 703-298-1228 https://www.dartmeadow.com/
 
 1213 N Kingshighway Suite 102 Cape Girardeau, Missouri, 63701
+
+[DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11312921/DART.Edge.AI.pdf)
