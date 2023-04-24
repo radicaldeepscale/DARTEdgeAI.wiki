@@ -1,6 +1,6 @@
-Welcome to the DARTE 
+Welcome to the DART Edge AI wiki!
 [DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11312889/DART.Edge.AI.pdf)
-dge AI wiki!
+
 
 DART Edge AI Low-level Language.
 
