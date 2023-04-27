@@ -25,7 +25,7 @@ Radical Deepscale LLC
 703-298-1228
 https://www.dartmeadow.com/
 Maintenance Link:
-https://Cotharticren.wixsites.com/dartmeadow
+https://cotharticren.wixsite.com/dartmeadow
 
 1213 N Kingshighway Suite 102
 Cape Girardeau, Missouri, 63701
