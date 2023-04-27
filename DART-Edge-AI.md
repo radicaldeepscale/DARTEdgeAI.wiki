@@ -18,12 +18,16 @@ Milestone 3: Opensource and Custom Hardware with DARTEdge AI for protyping after
 
 Chief Engineer,
 
-Justin C. Venable 
-Chief Executive Officer 
+Justin C. Venable
+Chief Executive Officer
 DART Meadow LLC 
 Radical Deepscale LLC 
-703-298-1228 https://www.dartmeadow.com/
+703-298-1228
+https://www.dartmeadow.com/
+Maintenance Link:
+https://Cotharticren.wixsites.com/dartmeadow
 
-1213 N Kingshighway Suite 102 Cape Girardeau, Missouri, 63701
+1213 N Kingshighway Suite 102
+Cape Girardeau, Missouri, 63701
 
 [DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11312921/DART.Edge.AI.pdf)
