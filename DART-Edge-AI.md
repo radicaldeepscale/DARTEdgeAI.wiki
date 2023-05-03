@@ -24,10 +24,11 @@ DART Meadow LLC
 Radical Deepscale LLC 
 703-298-1228
 https://www.dartmeadow.com/
+https://www.dartedgeai.com/
 Maintenance Link:
 https://cotharticren.wixsite.com/dartmeadow
 
 1213 N Kingshighway Suite 102
 Cape Girardeau, Missouri, 63701
 
-[DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11312921/DART.Edge.AI.pdf)
+
