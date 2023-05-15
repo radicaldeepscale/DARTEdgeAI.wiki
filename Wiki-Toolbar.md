@@ -1,1 +1,0 @@
-![Aluminum](https://photos.app.goo.gl/t7ghsmNe8XPQv7av9)
