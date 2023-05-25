@@ -2,7 +2,7 @@ Welcome to the DART Edge AI wiki!
 
 DART Edge AI Low-level Language.
 
-[DART Edge AI IDE ](https://twitter.com/DARTMeadow)
+[DART Edge AI IDE ](https://www.dartmeadow.com/dart-edge-ai-ide)
 
 The Initial main Branch upload consisted of a test with ChatGPT. Having not the hardware and OS desired to Prototype Embedding Characters in the Silicon Components, ChatGPT was able to emulate the materials for Prototyping - countering the lack of budget as well the current optimal production necessity being on the road at the time of this report.
 
