@@ -31,6 +31,7 @@ https://cotharticren.wixsite.com/dartmeadow
 1213 N Kingshighway Suite 102
 Cape Girardeau, Missouri, 63701
 
-[DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11560108/DART.Edge.AI.pdf)
+[DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11569281/DART.Edge.AI.pdf)
+
 
 ![sketch1684127768280](https://github.com/radicaldeepscale/DARTEdgeAI/assets/59750726/74d7a3f1-9143-42dc-b704-9cfd799581e7)
