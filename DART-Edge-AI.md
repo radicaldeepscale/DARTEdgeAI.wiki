@@ -36,4 +36,4 @@ Cape Girardeau, Missouri, 63701
 [DART Edge AI.pdf](https://github.com/radicaldeepscale/DARTEdgeAI/files/11569281/DART.Edge.AI.pdf)
 
 
-![sketch1684127768280](https://github.com/radicaldeepscale/DARTEdgeAI/assets/59750726/74d7a3f1-9143-42dc-b704-9cfd799581e7)
+![DART Edge AI IDE ](https://github.com/radicaldeepscale/DARTEdgeAI/blob/main/Screenshot_2023-05-25-16-44-20-85_40deb401b9ffe8e1df2f1cc5ba480b12.jpg)
