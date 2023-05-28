@@ -18,6 +18,11 @@ Milestone 2: A working DARTEdge AI IDE geared towards Apple Hardware With the op
 
 Milestone 3: Opensource and Custom Hardware with DARTEdge AI for protyping after builds. Winter 2024.
 
+
+Current Embedded DART Edge AI FPGA Emulator IDE Status:
+The Editor Pulls a Github Raw URL JavaScript for character syntax checking against a syntax rule set separately. The rule blocks are intended to be accessed with java much like comparing variables then build and execute can be performed. However this needs some work. Please Note that the DARTEdgeAI .edge language is intended for custom silicon material and components of appropriately measured Nuetron Blueprints. 
+
+
 Chief Engineer,
 
 Justin C. Venable
