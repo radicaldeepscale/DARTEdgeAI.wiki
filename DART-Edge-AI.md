@@ -27,12 +27,15 @@ The Editor Pulls a Github Raw URL JavaScript for character syntax checking again
 Chief Engineer,
 
 Justin C. Venable
+
 Chief Executive Officer
-DART Meadow LLC 
+
+DART Meadow LLC
+
 Radical Deepscale LLC 
 
 https://www.dartmeadow.com/
-https://www.dartmedge.com/
+https://www.dartedge.com/
 https://www.dartedgeai.com/
 
 Maintenance Link:
