@@ -36,34 +36,11 @@ Radical Circumference can be used to solve random curve measurement because in a
 
 Any random curve architecture is a measurable dynamic because an 1/8th of any size perfect circle geometry architecture always occurs.
 
-Author : Justin Craig Venable
-Radical Deepscale
-Https://www.radicaldeepscale.com/ ☄️☄️ @cern #cern ☄️☄️ @google #google @nasa #nasa @boeing #Boeing @generalelectric #generalelectric @rollsroycecars #rollsroyce #rollsroycecars @lamborghini #lamborghini @nvidiageforce #nvidiageforce #sky #reachforcreation @cocacola #cocacola #rfclabs #harpmaker #justincraigvenable #Symphony #orchestra #orchestrahall #music #composition #composer @losalamosnatlab #losalamos @northropgrumman #northropgrumman #cyberpunk @darpa #darpa @djiglobal #dji @greenheadsets #greenheadsets #artemis #nlp #mit
-
-ArcEdge Math Rules:
-
-Sphere 1:
-
-const diameter = document.getElementById(`diameter${num}`).value;
-	    const radicalValue = Math.sqrt(diameter * 3);
-	    const circumference = radicalValue ** 2;
-	    const area = circumference ** 2;
-	    const volume = area ** 3;
-	    const surfaceArea = volume * 0.25;
-
-Sphere 2:
-
-const diameter = document.getElementById(`diameter${num}`).value;
-	    const radicalValue = Math.sqrt(diameter * 3);
-	    const circumference = radicalValue ** 2;
-	    const area = circumference ** 2;
-	    const volume = area ** 3;
-	    const surfaceArea = volume * 0.25;
-
-
 # ArcEdge:
 
 ArcEdge Section 1 (Builder):
+
+Formula =  ((x*2)+1)/x
 
 x input
 
