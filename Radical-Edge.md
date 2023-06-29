@@ -1,4 +1,6 @@
-# Circumference:
+# Radical Edge Mathematics
+
+## Circumference:
 
 A circle, (√(diameter * 3)^2)^2 = Area
 
@@ -38,7 +40,7 @@ Radical Circumference can be used to solve random curve measurement because in a
 
 Any random curve architecture is a measurable dynamic because an 1/8th of any size perfect circle geometry architecture always occurs.
 
-# ArcEdge:
+## ArcEdge:
 
 ArcEdge Section 1 (Builder):
 
