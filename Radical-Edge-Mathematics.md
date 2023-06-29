@@ -12,7 +12,7 @@ The full set:
 ((√(diameter * 3)^2)^2)^3 = Sphere with Volume
 (((√(diameter * 3)^2)^2)^3) * .25 = Sphere Surface Area
 
-Author: Justin Craig Venable Venable.Https://www.reachforcreation.com/
+Author: Justin Craig Venable Venable.(https://dartedge.com/radicaledge)
 
 Basic math [raduis square in circle center(gradation measured by subtracting the square root of the raduis squared at an 1/8th of the opposite radius)]  VERSUS ratio(pi)
 
