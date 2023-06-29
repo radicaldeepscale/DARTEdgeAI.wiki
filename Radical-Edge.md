@@ -1,4 +1,4 @@
-# Radical Edge Mathematics
+# The Mathematics
 
 ## Circumference:
 
