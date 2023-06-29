@@ -7,6 +7,8 @@ This method is done for exact measurements. Because pi does not provide exact re
 
 The full set:
 
+### Formula =
+
 √(diameter * 3)^2 = Circumference
 (√(diameter * 3)^2)^2 = Area
 ((√(diameter * 3)^2)^2)^3 = Sphere with Volume
@@ -40,7 +42,7 @@ Any random curve architecture is a measurable dynamic because an 1/8th of any si
 
 ArcEdge Section 1 (Builder):
 
-Formula =  ((x*2)+1)/x
+### Formula =  ((x*2)+1)/x
 
 x input
 
@@ -69,7 +71,7 @@ Use the difference between ArcEdge Section 1 and ArcEdge Section 2 to find the A
 
 Therefore the arc length is defined by the following triangulation formula of 
 
-an,xc,ycn,yn,m
+### Formula = an,xc,ycn,yn,m
 
 an = number of individual iterations to perform based on number of curves in the arc
 xc = 0.125 the first 1/8 smaller the the arc curve symmetrical section
